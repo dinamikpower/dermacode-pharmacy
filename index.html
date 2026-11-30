@@ -11,17 +11,17 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;6..72,500;6..72,600&family=Manrope:wght@400;500;700&display=swap" rel="stylesheet">
 <style>
-/* Layout idea: address/hours strip, text menu row, brand-blue hero over a storefront photo, light sections with white cards and lime buttons. Colors taken from the DermaCode logo. Single light theme by choice. */
+/* Layout idea: address/hours strip, text menu row, calm navy hero over a storefront photo, light sections with white cards and lime buttons. Muted navy and soft lime echo the DermaCode logo without its full saturation. Single light theme by choice. */
 :root{
-  --slate:#0202fc;
-  --slate-2:#07073f;
-  --lime:#b3fb04;
-  --sage:#eef1f9;
+  --slate:#1e2a4a;
+  --slate-2:#121a30;
+  --lime:#c9e46e;
+  --sage:#f4f5f2;
   --paper:#ffffff;
-  --ink:#0f1236;
-  --muted:#566075;
-  --line:#d6dbec;
-  --olive:#0b0bd8;
+  --ink:#1a2030;
+  --muted:#5d6577;
+  --line:#dcdfe5;
+  --olive:#34509a;
   --display:"Newsreader","Georgia",serif;
   --body:"Manrope","Segoe UI",system-ui,sans-serif;
   /* Βάλτε εδώ τη φωτογραφία του καταστήματος, π.χ. url("img/store.jpg") */
@@ -47,7 +47,7 @@ a{color:inherit}
 .menu ul{display:flex;gap:6px 22px;flex-wrap:wrap;list-style:none;margin:0 auto;padding:10px 20px;max-width:1120px}
 .menu a{text-decoration:none;font-size:15px;font-weight:500;color:var(--slate)}
 .menu a:hover{text-decoration:underline;text-underline-offset:4px}
-.info{background:#e2e6f5;border-bottom:1px solid var(--line);font-size:14.5px}
+.info{background:#eaecef;border-bottom:1px solid var(--line);font-size:14.5px}
 .info .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:4px 24px;padding-top:9px;padding-bottom:9px}
 .info b{font-weight:700}
 .status{display:inline-flex;align-items:center;gap:8px;font-weight:700}
@@ -65,11 +65,11 @@ a{color:inherit}
 /* hero */
 .hero{position:relative;background:var(--slate);color:#fff;overflow:hidden}
 .hero::before{content:"";position:absolute;inset:0;background-image:var(--hero-img);background-size:cover;background-position:center;opacity:.35}
-.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(100deg,var(--slate) 35%,rgba(2,2,252,.55))}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(100deg,var(--slate) 35%,rgba(30,42,74,.55))}
 .hero .wrap{position:relative;z-index:1;padding-top:76px;padding-bottom:84px}
 .kicker{font-weight:700;font-size:13px;letter-spacing:.09em;text-transform:uppercase;color:var(--lime)}
 .hero h1{font-size:clamp(40px,6.4vw,70px);margin:16px 0 20px;max-width:14ch}
-.hero p{font-size:19px;max-width:54ch;color:#e6e8ff;margin:0 0 30px}
+.hero p{font-size:19px;max-width:54ch;color:#d9dfee;margin:0 0 30px}
 .cta{display:flex;flex-wrap:wrap;gap:12px}
 
 section{padding:64px 0}
@@ -106,9 +106,9 @@ tr.today-row th,tr.today-row td{font-weight:700;color:var(--olive)}
 .contact{list-style:none;margin:0 0 20px;padding:0;display:grid;gap:14px}
 .contact small{display:block;color:var(--muted);font-size:13px}
 .contact b{font-size:18px;font-weight:700}
-.map{margin-top:20px;border-radius:12px;background:#e2e6f5;border:1px dashed var(--line);min-height:150px;display:grid;place-items:center;color:var(--muted);font-size:14px;text-align:center;padding:14px}
+.map{margin-top:20px;border-radius:12px;background:#eaecef;border:1px dashed var(--line);min-height:150px;display:grid;place-items:center;color:var(--muted);font-size:14px;text-align:center;padding:14px}
 
-footer{background:var(--slate-2);color:#d9dcf5;padding:40px 0 30px;font-size:15px}
+footer{background:var(--slate-2);color:#d3d9e8;padding:40px 0 30px;font-size:15px}
 footer .wrap{display:grid;gap:10px}
 footer strong{color:#fff;font-family:var(--display);font-size:22px;font-weight:600}
 footer small{opacity:.75}
