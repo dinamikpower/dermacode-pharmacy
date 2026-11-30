@@ -37,18 +37,17 @@ a{color:inherit}
 .wrap{max-width:1120px;margin:0 auto;padding:0 20px}
 
 /* header */
-.top{background:transparent;border-bottom:1px solid rgba(255,255,255,.16)}
+.top{background:var(--paper);border-bottom:1px solid var(--line)}
 .top .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-top:14px;padding-bottom:14px}
 .brand{display:flex;align-items:center;gap:12px;text-decoration:none}
 .brand b{font-family:var(--display);font-size:26px;font-weight:600;letter-spacing:.01em;color:var(--slate);line-height:1.05;display:block}
-.brand small{display:block;color:#dfe4f0;font-size:13px}
+.brand small{display:block;color:var(--muted);font-size:13px}
 .top-actions{display:flex;gap:10px;align-items:center}
-.menu{background:transparent;border-bottom:1px solid rgba(255,255,255,.16)}
+.menu{background:var(--paper);border-bottom:1px solid var(--line)}
 .menu ul{display:flex;gap:6px 22px;flex-wrap:wrap;list-style:none;margin:0 auto;padding:10px 20px;max-width:1120px}
-.menu a{text-decoration:none;font-size:15px;font-weight:500;color:#fff}
+.menu a{text-decoration:none;font-size:15px;font-weight:500;color:var(--slate)}
 .menu a:hover{text-decoration:underline;text-underline-offset:4px}
-.info{background:rgba(0,0,0,.22);color:#e4e9f5;font-size:14.5px}
-.info a{color:#fff}
+.info{background:#eaecef;border-bottom:1px solid var(--line);font-size:14.5px}
 .info .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:4px 24px;padding-top:9px;padding-bottom:9px}
 .info b{font-weight:700}
 .status{display:inline-flex;align-items:center;gap:8px;font-weight:700}
@@ -67,9 +66,8 @@ a{color:inherit}
 .hero{position:relative;background:var(--slate);color:#fff;overflow:hidden}
 .hero::before{content:"";position:absolute;inset:0;background-image:var(--hero-img);background-size:cover;background-position:center;opacity:.35}
 .hero::after{content:"";position:absolute;inset:0;background:linear-gradient(100deg,var(--slate) 35%,rgba(30,42,74,.55))}
-.hero>*{position:relative;z-index:1}
-.hero-body .wrap{padding-top:64px;padding-bottom:84px}
-.top .btn.small{background:rgba(255,255,255,.12);border-color:rgba(255,255,255,.4);color:#fff}
+.hero-body{position:relative;z-index:1}
+.hero-body .wrap{padding-top:76px;padding-bottom:84px}
 .kicker{font-weight:700;font-size:13px;letter-spacing:.09em;text-transform:uppercase;color:var(--lime)}
 .hero h1{font-size:clamp(40px,6.4vw,70px);margin:16px 0 20px;max-width:14ch}
 .hero p{font-size:19px;max-width:54ch;color:#d9dfee;margin:0 0 30px}
@@ -115,13 +113,26 @@ footer{background:var(--slate-2);color:#d3d9e8;padding:40px 0 30px;font-size:15p
 footer .wrap{display:grid;gap:10px}
 footer strong{color:#fff;font-family:var(--display);font-size:22px;font-weight:600}
 footer small{opacity:.75}
-@media (max-width:640px){.top-actions .btn.small{display:none}.hero-body .wrap{padding-top:40px;padding-bottom:56px}}
+@media (max-width:640px){.top-actions .btn.small{display:none}.hero-body .wrap{padding-top:52px;padding-bottom:56px}}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
 </head>
 <body>
 
 <div class="hero" id="home">
+<div class="hero-body">
+    <div class="wrap">
+      <div class="kicker">Φαρμακείο από το [έτος] · [Περιοχή]</div>
+      <h1>Φροντίδα υγείας, δίπλα σας</h1>
+      <p>Ο φαρμακοποιός σας στο [Περιοχή]. Προσωπική συμβουλή, μετρήσεις υγείας, γαληνικά σκευάσματα και παράδοση στο σπίτι, από ανθρώπους που σας γνωρίζουν.</p>
+      <div class="cta">
+        <a class="btn" href="#ypiresies">Οι υπηρεσίες μας</a>
+        <a class="btn light" href="#episkepsi">Ωράριο και χάρτης</a>
+        <a class="btn line" href="#epikoinonia">Ρωτήστε τον φαρμακοποιό</a>
+      </div>
+    </div>
+  </div>
+</div>
 <header class="top">
   <div class="wrap">
     <a class="brand" href="#home" aria-label="Αρχική">
@@ -150,19 +161,6 @@ footer small{opacity:.75}
   </div>
 </div>
 
-<div class="hero-body">
-    <div class="wrap">
-      <div class="kicker">Φαρμακείο από το [έτος] · [Περιοχή]</div>
-      <h1>Φροντίδα υγείας, δίπλα σας</h1>
-      <p>Ο φαρμακοποιός σας στο [Περιοχή]. Προσωπική συμβουλή, μετρήσεις υγείας, γαληνικά σκευάσματα και παράδοση στο σπίτι, από ανθρώπους που σας γνωρίζουν.</p>
-      <div class="cta">
-        <a class="btn" href="#ypiresies">Οι υπηρεσίες μας</a>
-        <a class="btn light" href="#episkepsi">Ωράριο και χάρτης</a>
-        <a class="btn line" href="#epikoinonia">Ρωτήστε τον φαρμακοποιό</a>
-      </div>
-    </div>
-  </div>
-</div>
 <main id="top">
 
   <section id="ypiresies">
