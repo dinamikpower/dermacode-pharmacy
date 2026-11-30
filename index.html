@@ -2,586 +2,362 @@
 <html lang="el">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Zulu Team 6 — Training Group</title>
-<meta name="description" content="Σεμινάρια εκπαίδευσης Zulu Team 6. Δες τα προσεχή σεμινάρια και κλείσε τη θέση σου από την εφαρμογή.">
-<meta name="theme-color" content="#26272B">
-<meta property="og:type" content="website">
-<meta property="og:title" content="Zulu Team 6 — Training Group">
-<meta property="og:description" content="Δες τα προσεχή σεμινάρια και κλείσε τη θέση σου.">
-<meta property="og:image" content="https://zulu-team-6.web.app/assets/og.jpg">
-<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
-<meta property="og:url" content="https://zulu-team-6.web.app/">
-<meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:image" content="https://zulu-team-6.web.app/assets/og.jpg">
-<link rel="icon" href="assets/favicon.png" type="image/png">
-<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Roboto+Condensed:wght@400;500;700&display=swap" rel="stylesheet">
-<script>try{ if ("scrollRestoration" in history) history.scrollRestoration = "manual"; }catch(e){}</script>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow"><!-- αφαιρέστε το όταν βγει το τελικό site -->
+<title>DermaCode Pharmacy</title>
+<meta name="description" content="DermaCode Pharmacy, [Περιοχή]: ωράριο, εφημερίες, υπηρεσίες και επικοινωνία. Μετρήσεις υγείας, γαληνικά, κατ' οίκον παράδοση και προσωπική συμβουλή από τον φαρμακοποιό.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;6..72,500;6..72,600&family=Manrope:wght@400;500;700&display=swap" rel="stylesheet">
 <style>
-  :root { --dark:#26272B; --dark2:#1C1D20; --tan:#B29F82; --ink:#141414; --muted:#555; --soft:#F4F2EE; --line:rgba(0,0,0,.12); --head:"Roboto Condensed","Arial Narrow",Arial,sans-serif; }
-  * { box-sizing:border-box; -webkit-tap-highlight-color:transparent; }
-  html { scroll-behavior:smooth; scroll-padding-top:110px; }
-  html, body { margin:0; background:#fff; color:var(--ink); font-family:Montserrat,-apple-system,"Segoe UI",Roboto,Arial,sans-serif; -webkit-text-size-adjust:100%; }
-  h1,h2,h3 { font-family:var(--head); font-weight:400; text-transform:uppercase; letter-spacing:.04em; margin:0; }
-  a { color:inherit; }
-  /* Κεφαλίδα */
-  .bar { position:fixed; z-index:20; transition:background .2s; padding-bottom:10px !important; top:0; left:0; right:0; display:flex; align-items:center; justify-content:space-between; padding:calc(14px + env(safe-area-inset-top)) 22px 0; color:#fff; }
-  .bar.solid { background:var(--dark); box-shadow:0 2px 12px rgba(0,0,0,.35); }
-  .bar img { transition:width .2s,height .2s; }
-  .bar.solid img { width:80px; height:80px; }
-  .rt { display:flex; align-items:center; gap:2px; flex:1; justify-content:flex-end; }
-  .lt { flex:1; display:flex; align-items:center; }
-  .dn { display:none; }
-  @media (min-width:1150px) {
-    #menu-open { display:none !important; }
-    .dn { display:flex; gap:26px; align-items:center; }
-    .lt { justify-content:flex-end; }
-    .rt { justify-content:flex-start; }
-    .nl { padding-right:44px; }
-    .nr { padding-left:44px; }
-    .rt #lang { margin-left:auto; }
-    .dn a { color:#fff; text-decoration:none; font-family:var(--head); text-transform:uppercase; letter-spacing:.12em; font-size:15px; padding:8px 0; border-bottom:2px solid transparent; white-space:nowrap; }
-    .dn a:hover { border-bottom-color:var(--tan); }
-  }
-  .bar #lang { width:30px; height:20px; padding:0; margin-right:6px; border:1px solid rgba(255,255,255,.55); border-radius:3px; overflow:hidden; opacity:.9; }
-  .bar #lang svg { width:100%; height:100%; display:block; stroke:none; stroke-width:0; fill:none; }
-  .bar > button, .bar a.ic { background:none; border:0; color:#fff; width:44px; height:44px; padding:0; display:flex; align-items:center; justify-content:center; cursor:pointer; }
-  .bar svg { width:28px; height:28px; stroke:#fff; fill:none; stroke-width:1.8; stroke-linecap:round; }
-  #menu-open { -webkit-appearance:none; appearance:none; background:transparent; border:0; border-radius:0; box-shadow:none; outline:none; color:#fff; width:48px; height:48px; padding:0; display:flex; align-items:center; justify-content:center; cursor:pointer; }
-  #menu-open svg { width:32px; height:32px; stroke-width:3.4; stroke:#fff; filter:drop-shadow(0 1px 3px rgba(0,0,0,.5)); }
-  .bar img { width:115px; height:115px; border-radius:50%; display:block; }
-  .menu { position:fixed; inset:0; z-index:40; background:rgba(0,0,0,.55); display:none; align-items:center; justify-content:center; padding:20px; }
-  .menu.on { display:flex; }
-  .menu .panel { position:relative; width:min(300px,86vw); background:var(--dark); padding:48px 28px 30px; display:flex; flex-direction:column; align-items:center; gap:20px; box-shadow:0 20px 60px rgba(0,0,0,.5); animation:rise .2s ease both; }
-  .menu a { color:#fff; text-decoration:none; font-family:var(--head); font-size:22px; letter-spacing:.12em; text-transform:uppercase; }
-  .menu a:active { color:var(--tan); }
-  .menu .x { position:absolute; top:6px; right:10px; width:40px; height:40px; display:flex; align-items:center; justify-content:center; color:#fff; font-size:32px; line-height:1; cursor:pointer; }
-  /* Εισαγωγή */
-  .hero { position:relative; min-height:92vh; display:flex; align-items:center; justify-content:center; text-align:center; color:#fff; padding:150px 22px 70px; background:linear-gradient(rgba(20,20,22,.5),rgba(20,20,22,.68)),url(assets/hero.jpg) center 60%/cover no-repeat; overflow:hidden; }
-  .hero-bg { position:absolute; inset:0; opacity:.45; }
-  .hero-bg video { width:100%; height:100%; object-fit:cover; }
-  .hero > div { position:relative; max-width:760px; }
-  .hero h1 { font-size:clamp(38px,9vw,72px); line-height:1.12; }
-  .hero .tag { font-size:13px; letter-spacing:.26em; text-transform:uppercase; margin:20px 0 26px; line-height:1.9; }
-  .btn { display:inline-block; font-family:var(--head); text-transform:uppercase; letter-spacing:.1em; font-size:17px; text-decoration:none; padding:14px 34px; border:2px solid #fff; color:#fff; background:transparent; }
-  .btn.tan { background:var(--tan); border-color:var(--tan); color:#fff; font-size:15px; padding:12px 30px; }
-  .sub { font-size:12px; letter-spacing:.12em; margin:16px 0 0; opacity:.8; text-transform:uppercase; }
-  .notice { display:none; margin:0; padding:16px 22px; background:#FFF4D6; border-bottom:1px solid #E6CF8A; font-size:14px; line-height:1.55; text-align:center; }
-  /* Ενότητες */
-  section { padding:64px 22px; text-align:center; }
-  section.soft { background:var(--soft); }
-  .in { max-width:1040px; margin:0 auto; }
-  h2 { font-size:clamp(28px,6vw,40px); margin-bottom:30px; }
-  .cards4 { display:grid; grid-template-columns:repeat(auto-fit,minmax(230px,1fr)); gap:44px 24px; }
-  .cards4 .c { display:flex; flex-direction:column; align-items:center; }
-  .circ { width:132px; height:132px; border-radius:50%; border:4px solid var(--ink); display:flex; align-items:center; justify-content:center; margin-bottom:20px; }
-  .circ svg { width:58px; height:58px; stroke:var(--ink); fill:none; stroke-width:1.5; stroke-linecap:round; stroke-linejoin:round; }
-  .cards4 h3 { font-size:26px; margin-bottom:8px; }
-  .cards4 p { margin:0 0 20px; font-size:15px; letter-spacing:.03em; }
-  .motto { margin:34px auto 0; max-width:640px; padding:26px 22px; background:var(--dark); color:#fff; font-family:var(--head); text-transform:uppercase; letter-spacing:.05em; font-size:clamp(20px,4.8vw,28px); line-height:1.4; text-align:center; }
-  .about h2 { font-weight:700; }
-  .about p { font-weight:600; }
-  .about p.lead { font-weight:700; font-family:var(--head); text-transform:uppercase; letter-spacing:.06em; font-size:clamp(20px,4.6vw,26px); line-height:1.4; color:var(--tan); margin-bottom:26px; }
-  .about p { max-width:720px; margin:0 auto 18px; font-size:16px; line-height:2; letter-spacing:.02em; }
-  .about a.t { color:var(--tan); font-weight:600; text-decoration:none; border-bottom:2px solid rgba(178,159,130,.4); }
-  .types { display:grid; grid-template-columns:repeat(2,1fr); gap:36px 14px; }
-  .types div { display:flex; flex-direction:column; align-items:center; gap:12px; }
-  .types .circ { width:92px; height:92px; border-width:3px; margin:0; transition:background .15s; }
-  .types .circ svg { width:40px; height:40px; }
-  .types { align-items:start; }
-  .types .tp { cursor:pointer; user-select:none; }
-  .types .d { font-size:13.5px; line-height:1.55; color:var(--muted); max-width:260px; display:none; }
-  .types .tp.open .d { display:block; animation:rise .3s ease both; }
-  @media (min-width:900px) and (hover:hover) {
-    .types { grid-template-columns:repeat(6,1fr); gap:20px 14px; }
-    .types .tp { position:relative; }
-      .types .d, .types .tp.open .d { display:none; position:absolute; top:100%; left:50%; transform:translateX(-50%); width:250px; max-width:none; margin-top:8px; padding:14px 16px; background:var(--dark); color:#fff; text-align:left; z-index:6; box-shadow:0 8px 24px rgba(0,0,0,.3); animation:none; }
-    .types .tp:hover .d, .types .tp:focus-visible .d { display:block; }
-    .types .tp:first-child .d { left:0; transform:none; }
-    .types .tp:last-child .d { left:auto; right:0; transform:none; }
-    .types .tp:hover .circ { background:var(--ink); }
-    .types .tp:hover .circ svg { stroke:#fff; }
-  }
-  .types .tp:focus-visible .circ { outline:3px solid var(--tan); outline-offset:3px; }
-  .types b { font-family:var(--head); font-weight:500; text-transform:uppercase; letter-spacing:.06em; font-size:17px; line-height:1.25; }
-  /* Σεμινάρια */
-  .sem { display:flex; gap:16px; align-items:center; text-align:left; padding:16px 18px; background:#fff; border:1px solid var(--line); margin-bottom:12px; }
-  .date { flex-shrink:0; width:58px; text-align:center; background:var(--dark); color:#fff; padding:8px 0 7px; }
-  .date b { display:block; font-family:var(--head); font-size:26px; line-height:1; font-weight:500; }
-  .date span { font-size:11px; text-transform:uppercase; letter-spacing:.08em; color:#CFC3AE; }
-  .sem .t { font-family:var(--head); text-transform:uppercase; letter-spacing:.05em; font-size:20px; }
-  .sem .m { color:var(--muted); font-size:13.5px; margin-top:3px; line-height:1.4; }
-  .sbtn { font-size:13px !important; padding:9px 18px !important; margin-top:12px; }
-  .pill { display:inline-block; margin-top:8px; font-size:11.5px; font-weight:600; padding:3px 10px; background:#E4F2E9; color:#1F7A47; }
-  .pill.full { background:#FBE6E6; color:#B3262B; }
-  .card { background:#fff; border:1px solid var(--line); padding:18px; }
-  .empty { color:var(--muted); text-align:center; font-size:15px; line-height:1.6; }
-  video { width:100%; display:block; background:#000; }
-  /* Στιγμιότυπα */
-  .gallery { display:flex; gap:0; overflow-x:auto; scroll-snap-type:x mandatory; margin:0 -22px; -webkit-overflow-scrolling:touch; scrollbar-width:none; }
-  .gallery::-webkit-scrollbar { display:none; }
-  .gallery .g { flex:0 0 50%; min-width:210px; max-width:360px; aspect-ratio:3/4; scroll-snap-align:start; position:relative; background:#111; cursor:pointer; overflow:hidden; }
-  .gallery .g img, .gallery .g video { width:100%; height:100%; object-fit:cover; display:block; }
-  .gallery .g .play { position:absolute; inset:0; display:flex; align-items:center; justify-content:center; background:linear-gradient(transparent 55%, rgba(0,0,0,.5)); }
-  .gallery .g .play i { width:54px; height:54px; border-radius:50%; background:rgba(255,255,255,.9); display:flex; align-items:center; justify-content:center; }
-  .gallery .g .play i::after { content:""; border-left:16px solid #14191A; border-top:10px solid transparent; border-bottom:10px solid transparent; margin-left:4px; }
-  .gallery .g .cap { position:absolute; left:12px; right:12px; bottom:10px; font-size:12.5px; font-weight:600; color:#fff; text-align:left; text-shadow:0 1px 6px rgba(0,0,0,.8); }
-  .lightbox { position:fixed; inset:0; z-index:50; background:rgba(0,0,0,.92); display:flex; align-items:center; justify-content:center; padding:16px; }
-  .lightbox img, .lightbox video { max-width:100%; max-height:90vh; }
-  .lightbox button { position:absolute; top:calc(12px + env(safe-area-inset-top)); right:14px; width:42px; height:42px; border-radius:50%; border:none; background:rgba(255,255,255,.16); color:#fff; font-size:22px; cursor:pointer; }
-  .cal { background:#fff; border:1px solid var(--line); padding:16px 14px 12px; margin-bottom:18px; }
-  .cal .hd { display:flex; align-items:center; justify-content:space-between; margin-bottom:10px; }
-  .cal .hd b { font-family:var(--head); text-transform:uppercase; letter-spacing:.1em; font-size:19px; font-weight:500; }
-  .cal .hd button { width:38px; height:38px; border:1px solid var(--line); background:#fff; font-size:18px; cursor:pointer; color:var(--ink); }
-  .cal .hd button:disabled { opacity:.3; cursor:default; }
-  .cal .g7 { display:grid; grid-template-columns:repeat(7,1fr); gap:4px; text-align:center; }
-  .cal .wd { font-size:11px; letter-spacing:.06em; color:var(--muted); padding:4px 0; font-weight:600; }
-  .cal .d { aspect-ratio:1; display:flex; align-items:center; justify-content:center; font-size:14px; color:var(--ink); position:relative; }
-  .cal .d.on { background:var(--dark); color:#fff; font-weight:700; cursor:pointer; }
-  .cal .d.on.full { background:#B3262B; }
-  .cal .d.today { outline:2px solid var(--tan); outline-offset:-2px; }
-  .cal .d.sel { box-shadow:0 0 0 3px var(--tan); }
-  .sem.hl { border-color:var(--tan); box-shadow:0 0 0 2px var(--tan); }
-  /* Οδηγίες */
-  .tabs { display:flex; justify-content:center; gap:0; margin-bottom:22px; }
-  .tabs button { padding:11px 28px; border:2px solid var(--ink); background:transparent; color:var(--ink); font-family:var(--head); text-transform:uppercase; letter-spacing:.1em; font-size:15px; cursor:pointer; }
-  .tabs button.on { background:var(--ink); color:#fff; }
-  ol { margin:0 auto; padding:0 0 0 22px; max-width:480px; text-align:left; line-height:1.9; font-size:15px; }
-  ol li::marker { color:var(--tan); font-weight:700; }
-  .faq details { border-top:1px solid var(--line); text-align:left; }
-  .faq details:last-child { border-bottom:1px solid var(--line); }
-  .faq summary { list-style:none; cursor:pointer; padding:18px 4px; font-family:var(--head); text-transform:uppercase; letter-spacing:.06em; font-size:18px; display:flex; justify-content:space-between; gap:12px; }
-  .faq summary::-webkit-details-marker { display:none; }
-  .faq summary::after { content:"+"; font-size:22px; line-height:1; }
-  .faq details[open] summary::after { content:"–"; }
-  .faq p { margin:0 4px 20px; line-height:1.8; font-size:15px; color:var(--muted); }
-  /* Υποσέλιδο */
-  footer { background:var(--dark); color:#fff; padding:44px 22px calc(36px + env(safe-area-inset-bottom)); }
-  footer .row { max-width:1040px; margin:0 auto; display:flex; align-items:center; gap:22px; flex-wrap:wrap; justify-content:space-between; }
-  footer .row img { width:74px; height:74px; border-radius:50%; }
-  .soc { display:flex; gap:20px; flex-wrap:wrap; align-items:center; }
-  .soc svg { width:28px; height:28px; fill:#fff; }
-  .acc { max-width:1040px; margin:26px auto 0; }
-  .acc details { border-top:1px solid rgba(255,255,255,.18); }
-  .acc details:last-child { border-bottom:1px solid rgba(255,255,255,.18); }
-  .acc summary { list-style:none; cursor:pointer; padding:20px 0; letter-spacing:.3em; text-transform:uppercase; font-family:var(--head); font-size:15px; display:flex; justify-content:space-between; }
-  .acc summary::-webkit-details-marker { display:none; }
-  .acc summary::after { content:"⌄"; letter-spacing:0; }
-  .acc details[open] summary::after { content:"⌃"; }
-  .acc p { margin:0 0 20px; line-height:1.9; font-size:14.5px; color:#D5D5D5; }
-  .acc a { color:var(--tan); }
-  footer .copy { max-width:1040px; margin:24px auto 0; font-size:12px; letter-spacing:.06em; color:#9A9A9A; }
-  .hidden { display:none !important; }
-  @keyframes rise { from { opacity:0; transform:translateY(10px); } to { opacity:1; transform:none; } }
-  .sem { animation:rise .5s ease both; }
-  @media (prefers-reduced-motion: reduce) { * { animation:none !important; transition:none !important; scroll-behavior:auto !important; } }
+/* Layout idea: address/hours strip, text menu row, dark slate hero over a storefront photo, sage sections with white cards and lime buttons. Single light theme by choice. */
+:root{
+  --slate:#263943;
+  --slate-2:#1b2a31;
+  --lime:#dce94a;
+  --sage:#eef0e8;
+  --paper:#ffffff;
+  --ink:#1d2b31;
+  --muted:#5a6a70;
+  --line:#d4d9cc;
+  --olive:#5b6b1f;
+  --display:"Newsreader","Georgia",serif;
+  --body:"Manrope","Segoe UI",system-ui,sans-serif;
+  /* Βάλτε εδώ τη φωτογραφία του καταστήματος, π.χ. url("img/store.jpg") */
+  --hero-img:none;
+  color-scheme:light;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--sage);color:var(--ink);font-family:var(--body);font-size:17px;line-height:1.6}
+h1,h2,h3{font-family:var(--display);font-weight:500;line-height:1.12;margin:0;text-wrap:balance}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--olive);outline-offset:3px;border-radius:6px}
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+
+/* header */
+.top{background:var(--paper);border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-top:14px;padding-bottom:14px}
+.brand{display:flex;align-items:center;gap:12px;text-decoration:none}
+.brand b{font-family:var(--display);font-size:26px;font-weight:600;letter-spacing:.01em;color:var(--slate);line-height:1.05;display:block}
+.brand small{display:block;color:var(--muted);font-size:13px}
+.top-actions{display:flex;gap:10px;align-items:center}
+.menu{background:var(--paper);border-bottom:1px solid var(--line)}
+.menu ul{display:flex;gap:6px 22px;flex-wrap:wrap;list-style:none;margin:0 auto;padding:10px 20px;max-width:1120px}
+.menu a{text-decoration:none;font-size:15px;font-weight:500;color:var(--slate)}
+.menu a:hover{text-decoration:underline;text-underline-offset:4px}
+.info{background:#e6e9dc;border-bottom:1px solid var(--line);font-size:14.5px}
+.info .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:4px 24px;padding-top:9px;padding-bottom:9px}
+.info b{font-weight:700}
+.status{display:inline-flex;align-items:center;gap:8px;font-weight:700}
+.dot{width:10px;height:10px;border-radius:50%;background:#8a958f}
+.status.open .dot{background:#2f9e5b;box-shadow:0 0 0 4px rgba(47,158,91,.2)}
+.status.closed .dot{background:#c2362b}
+
+.btn{display:inline-flex;align-items:center;justify-content:center;padding:13px 24px;border-radius:999px;background:var(--lime);color:var(--slate-2);font:inherit;font-weight:700;text-decoration:none;border:2px solid var(--lime);cursor:pointer}
+.btn:hover{filter:brightness(.95)}
+.btn.light{background:var(--paper);border-color:var(--paper)}
+.btn.line{background:transparent;color:#fff;border-color:rgba(255,255,255,.55)}
+.btn.small{padding:9px 16px;font-size:15px;background:var(--paper);border-color:var(--line);color:var(--slate)}
+.link{font-weight:700;color:var(--slate);text-underline-offset:4px}
+
+/* hero */
+.hero{position:relative;background:var(--slate);color:#fff;overflow:hidden}
+.hero::before{content:"";position:absolute;inset:0;background-image:var(--hero-img);background-size:cover;background-position:center;opacity:.35}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(100deg,var(--slate) 35%,rgba(38,57,67,.55))}
+.hero .wrap{position:relative;z-index:1;padding-top:76px;padding-bottom:84px}
+.kicker{font-weight:700;font-size:13px;letter-spacing:.09em;text-transform:uppercase;color:var(--lime)}
+.hero h1{font-size:clamp(40px,6.4vw,70px);margin:16px 0 20px;max-width:14ch}
+.hero p{font-size:19px;max-width:54ch;color:#d6dee0;margin:0 0 30px}
+.cta{display:flex;flex-wrap:wrap;gap:12px}
+
+section{padding:64px 0}
+section.white{background:var(--paper)}
+.eyebrow{font-weight:700;font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:var(--olive);margin-bottom:10px}
+section h2{font-size:clamp(30px,4.4vw,44px);margin-bottom:12px;color:var(--slate)}
+.sub{color:var(--muted);max-width:58ch;margin:0 0 32px}
+
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:18px}
+.card{background:var(--paper);border:1px solid var(--line);border-radius:14px;padding:24px;display:flex;flex-direction:column;gap:10px}
+.card.hl{border:2px solid var(--olive)}
+.card h3{font-size:24px;color:var(--slate)}
+.card p{margin:0;color:var(--muted);font-size:15.5px}
+.card .tag{align-self:flex-start;background:var(--lime);color:var(--slate-2);font-size:12.5px;font-weight:700;border-radius:999px;padding:3px 12px}
+.card .foot{margin-top:auto;padding-top:10px}
+.num{font-family:var(--display);font-size:15px;color:var(--olive);font-weight:600}
+
+.about{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center}
+.photo{aspect-ratio:4/3;border-radius:16px;background:var(--slate);color:#cfd9dc;display:grid;place-items:center;text-align:center;padding:20px;font-size:15px;background-image:var(--owner-img,none);background-size:cover;background-position:center}
+.about p{color:var(--muted);margin:0 0 14px}
+.timeline{list-style:none;margin:22px 0 0;padding:0;display:grid;gap:14px;border-left:2px solid var(--line);padding-left:20px}
+.timeline b{font-family:var(--display);font-size:20px;color:var(--slate);display:block}
+.timeline span{color:var(--muted);font-size:15px}
+@media (max-width:820px){.about{grid-template-columns:1fr;gap:28px}}
+
+.split{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+@media (max-width:820px){.split{grid-template-columns:1fr}}
+table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}
+th,td{text-align:left;padding:10px 2px;border-bottom:1px solid var(--line);font-size:16px}
+th{font-weight:500}
+td{text-align:right;font-weight:500}
+tr.today-row th,tr.today-row td{font-weight:700;color:var(--olive)}
+.note{color:var(--muted);font-size:14px;margin:14px 0 0}
+.contact{list-style:none;margin:0 0 20px;padding:0;display:grid;gap:14px}
+.contact small{display:block;color:var(--muted);font-size:13px}
+.contact b{font-size:18px;font-weight:700}
+.map{margin-top:20px;border-radius:12px;background:#dfe4d6;border:1px dashed var(--line);min-height:150px;display:grid;place-items:center;color:var(--muted);font-size:14px;text-align:center;padding:14px}
+
+footer{background:var(--slate-2);color:#d6dee0;padding:40px 0 30px;font-size:15px}
+footer .wrap{display:grid;gap:10px}
+footer strong{color:#fff;font-family:var(--display);font-size:22px;font-weight:600}
+footer small{opacity:.75}
+@media (max-width:640px){.top-actions .btn.small{display:none}.hero .wrap{padding-top:52px;padding-bottom:56px}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
 </head>
 <body>
-<header class="bar">
-  <div class="lt">
-    <div role="button" tabindex="0" id="menu-open" aria-label="Μενού"><svg viewBox="0 0 28 28"><path d="M3 8h22M3 14h22M3 20h22"/></svg></div>
-    <nav class="dn nl"><a href="#training">Σεμινάρια</a><a href="#seminars">Πρόγραμμα</a><a href="#about">Ποιοι είμαστε</a></nav>
-  </div>
-  <img src="assets/logo.png" alt="Zulu Team 6 Training Group" width="92" height="92">
-  <div class="rt">
-    <nav class="dn nr"><a href="#app">Εγγραφή</a><a href="#faq">Ερωτήσεις</a><a href="#contact">Επικοινωνία</a></nav>
-    <button type="button" id="lang" aria-label="Language"></button><a class="ic" id="login" href="https://zuluteam6.web.app/" aria-label="Είσοδος στην εφαρμογή"><svg viewBox="0 0 28 28"><circle cx="14" cy="10" r="5"/><path d="M4.5 25c1-5.5 5-8 9.500-8s8.500 2.500 9.500 8"/></svg></a>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#top" aria-label="Αρχική">
+      <svg width="42" height="42" viewBox="0 0 42 42" aria-hidden="true"><rect width="42" height="42" rx="10" fill="#263943"/><path d="M18 8h6v10h10v6H24v10h-6V24H8v-6h10z" fill="#dce94a"/></svg>
+      <span><b>DermaCode</b><small>Pharmacy · [Περιοχή]</small></span>
+    </a>
+    <div class="top-actions">
+      <a class="btn small" href="#epikoinonia">Επικοινωνία</a>
+      <a class="btn small" id="waLink" href="https://wa.me/302100000000">WhatsApp</a>
+    </div>
   </div>
 </header>
-<nav class="menu" id="menu" aria-label="Menu">
-  <div class="panel">
-    <div class="x" id="menu-close" role="button" tabindex="0" aria-label="Κλείσιμο">×</div>
-    <a href="#training">Σεμινάρια</a>
-    <a href="#seminars">Πρόγραμμα</a>
-    <a href="#about">Ποιοι είμαστε</a>
-    <a href="#app">Εγγραφή</a>
-    <a href="#faq">Ερωτήσεις</a>
-    <a href="#contact">Επικοινωνία</a>
-  </div>
+<nav class="menu" aria-label="Κύριο μενού">
+  <ul>
+    <li><a href="#ypiresies">Υπηρεσίες</a></li>
+    <li><a href="#frontida">Φροντίδα της εποχής</a></li>
+    <li><a href="#poioi-eimaste">Το φαρμακείο</a></li>
+    <li><a href="#episkepsi">Επίσκεψη</a></li>
+    <li><a href="#epikoinonia">Επικοινωνία</a></li>
+  </ul>
 </nav>
-
-<div class="hero">
-  <div class="hero-bg hidden" id="hero-bg"></div>
-  <div>
-    <h1>Εκπαίδευση βασισμένη στην εμπειρία</h1>
-    <p class="tag">Zulu Team 6 · Training Group</p>
-    <a class="btn" id="cta" href="https://zuluteam6.web.app/">Εγγραφή / Είσοδος στην εφαρμογή</a>
+<div class="info">
+  <div class="wrap">
+    <span><a href="#" id="infoAddr" style="text-underline-offset:3px"><b>[Οδός] [00], [Περιοχή], [Τ.Κ.]</b></a> · [Ονοματεπώνυμο] · ΑΦΜ [000000000]</span>
+    <span class="status" id="status"><span class="dot"></span><span id="statusText">Έλεγχος ωραρίου…</span></span>
   </div>
 </div>
 
-<div class="notice" id="inapp">
-  <b>Άνοιξες τη σελίδα μέσα από το Instagram.</b><br>
-  Για να προσθέσεις την εφαρμογή στο κινητό σου, πάτα τις τρεις τελείες (⋯) πάνω δεξιά και διάλεξε <b>«Άνοιγμα στο Safari»</b> (ή «Άνοιγμα στον browser»).
-</div>
-
-<section id="video-sec" class="hidden" style="padding:0">
-  <video id="story-video" playsinline controls preload="metadata" poster="assets/hero.jpg"></video>
-</section>
-
-<section>
-  <div class="in cards4">
-    <div class="c"><div class="circ"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.500"/><circle cx="12" cy="12" r="4.500"/><circle cx="12" cy="12" r=".8"/></svg></div><h3>Σεμινάρια</h3><p>Από τα βασικά μέχρι τα προχωρημένα</p><a class="btn tan" href="#training">Δες τα</a></div>
-    <div class="c"><div class="circ"><svg viewBox="0 0 24 24"><rect x="3.500" y="5" width="17" height="15" rx="1"/><path d="M3.500 10h17M8 3v4M16 3v4"/></svg></div><h3>Πρόγραμμα</h3><p>Προσεχή σεμινάρια και διαθέσιμες θέσεις</p><a class="btn tan" href="#seminars">Πρόγραμμα</a></div>
-    <div class="c"><div class="circ"><svg viewBox="0 0 24 24"><rect x="7" y="2.500" width="10" height="19" rx="2"/><path d="M11 18.500h2"/></svg></div><h3>Εφαρμογή</h3><p>Εγγραφή, πρόοδος και επίπεδα</p><a class="btn tan" href="#app">Οδηγίες</a></div>
-    <div class="c"><div class="circ"><svg viewBox="0 0 24 24"><path d="M4 5h16v11H9l-5 4z"/></svg></div><h3>Επικοινωνία</h3><p>Ιδιωτικές και προσαρμοσμένες εκπαιδεύσεις</p><a class="btn tan" href="mailto:zuluteam6@hotmail.com">Email</a></div>
-  </div>
-</section>
-
-<section class="soft about" id="about">
-  <div class="in">
-    <h2>Ποιοι είμαστε</h2>
-    <p class="lead">Η εμπειρία γίνεται γνώση μόνο όταν μεταδίδεται σωστά.</p>
-    <p>Πίσω από το Zulu Team 6 Training Group βρίσκονται τρεις εκπαιδευτές, με περισσότερα από έξι χρόνια υπηρεσίας ο καθένας σε μονάδες ειδικών επιχειρήσεων. Όσα διδάσκουμε δεν προέρχονται από εγχειρίδια, αλλά από την πράξη και από εκπαιδεύσεις με πιστοποιήσεις του ΝΑΤΟ.</p>
-    <p>Δεν απευθυνόμαστε σε λίγους εκλεκτούς. Απευθυνόμαστε σε όποιον έχει διάθεση να μάθει και να εξελιχθεί: επαγγελματίες που το χρειάζονται στη δουλειά τους, εφέδρους που θέλουν να μένουν έτοιμοι, και κάθε άνθρωπο με πραγματική θέληση.</p>
-    <p>Αυτό που μας ξεχωρίζει είναι ο τρόπος που μεταδίδουμε τη γνώση. Παίρνουμε την εμπειρία μας και την κάνουμε απλή και κατανοητή, ώστε ο καθένας να φεύγει από το σεμινάριο γνωρίζοντας κάτι που δεν ήξερε όταν ήρθε.</p>
-  </div>
-</section>
-
-<section id="purpose">
-  <div class="in about" style="max-width:720px">
-    <h2>Ο σκοπός μας</h2>
-    <p class="lead">Ετοιμότητα που χτίζεται πριν χρειαστεί.</p>
-    <p>Η εφεδρεία έχει αποκτήσει πλέον κεντρικό ρόλο στην Ελλάδα. Όλο και περισσότεροι πολίτες θέλουν να είναι έτοιμοι να ανταποκριθούν όταν χρειαστεί, και όχι απλώς να υπάρχουν στα μητρώα.</p>
-    <p>Σκοπός μας είναι να τους δώσουμε τα εφόδια: σωστή τεχνική, ασφαλείς πρακτικές και αυτοπεποίθηση, μέσα από εκπαίδευση βασισμένη σε πραγματική εμπειρία. Θέλουμε ο εφεδρος, ο επαγγελματίας και ο απλός πολίτης να φεύγουν από κάθε σεμινάριο πιο ικανοί, πιο ασφαλείς και πιο έτοιμοι.</p>
-    <blockquote class="motto">«Καλύτερα να είσαι ένας πολεμιστής στον κήπο, παρά ένας κηπουρός στον πόλεμο.»</blockquote>
-  </div>
-</section>
-
-<section id="training">
-  <div class="in">
-    <h2>Εκπαίδευση σε</h2>
-    <div class="types">
-      <div class="tp" role="button" tabindex="0" aria-expanded="false"><div class="circ"><svg viewBox="0 0 24 24"><rect x="4" y="3" width="16" height="18" rx="1.5"/><path d="M12 3v18M9 12h.01M15 12h.01"/></svg></div><b>CQB Basic</b><span class="d">Εκπαίδευση στις βασικές αρχές τακτικής κίνησης και μάχης εντός κατοικημένων τόπων. Τακτική κίνηση, room clearing, σενάρια και αντιδράσεις</span></div>
-      <div class="tp" role="button" tabindex="0" aria-expanded="false"><div class="circ"><svg viewBox="0 0 24 24"><path d="M3 20V8l9-5 9 5v12"/><path d="M9 20v-6h6v6"/></svg></div><b>CQB Advanced 1</b><span class="d">Πέρα από τα βασικά: ομαδική δράση και πιο απαιτητικά σενάρια.</span></div>
-      <div class="tp" role="button" tabindex="0" aria-expanded="false"><div class="circ"><svg viewBox="0 0 24 24"><path d="M3 20V8l9-5 9 5v12"/><path d="M8 20v-5h3v5M13 20v-5h3v5"/><path d="M12 3v5"/></svg></div><b>CQB Advanced 2</b><span class="d">Το υψηλότερο επίπεδο: σύνθετα σενάρια και συντονισμός ομάδας υπό πίεση.</span></div>
-      <div class="tp" role="button" tabindex="0" aria-expanded="false"><div class="circ"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.500"/><circle cx="12" cy="12" r="4.500"/><circle cx="12" cy="12" r=".8"/></svg></div><b>Combat Pistol</b><span class="d">Χειρισμός πιστολιού με σωστή τεχνική, ακρίβεια και ασφάλεια.</span></div>
-      <div class="tp" role="button" tabindex="0" aria-expanded="false"><div class="circ"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="7.500"/><path d="M12 2v5M12 17v5M2 12h5M17 12h5"/></svg></div><b>Sniper Fieldcraft &amp; Tactics</b><span class="d">Παρατήρηση, συγκάλυψη και τακτική του σκοπευτή στο πεδίο.</span></div>
-      <div class="tp" role="button" tabindex="0" aria-expanded="false"><div class="circ"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M15.500 8.500l-2 5-5 2 2-5z"/></svg></div><b>Tactical Patrol Movement &amp; Navigation</b><span class="d">Τακτική κίνηση περιπολίας και προσανατολισμός στο πεδίο.</span></div>
+<main id="top">
+  <div class="hero">
+    <div class="wrap">
+      <div class="kicker">Φαρμακείο από το [έτος] · [Περιοχή]</div>
+      <h1>Φροντίδα υγείας, δίπλα σας</h1>
+      <p>Ο φαρμακοποιός σας στο [Περιοχή]. Προσωπική συμβουλή, μετρήσεις υγείας, γαληνικά σκευάσματα και παράδοση στο σπίτι, από ανθρώπους που σας γνωρίζουν.</p>
+      <div class="cta">
+        <a class="btn" href="#ypiresies">Οι υπηρεσίες μας</a>
+        <a class="btn light" href="#episkepsi">Ωράριο και χάρτης</a>
+        <a class="btn line" href="#epikoinonia">Ρωτήστε τον φαρμακοποιό</a>
+      </div>
     </div>
   </div>
-</section>
 
-<section id="gallery-sec" class="hidden" style="background:var(--soft)">
-  <div class="in"><h2>Στιγμιότυπα</h2></div>
-  <div class="gallery" id="gallery"></div>
-</section>
-
-<section id="seminars">
-  <div class="in" style="max-width:640px">
-    <h2>Προσεχή σεμινάρια</h2>
-    <div id="cal" class="cal hidden"></div>
-    <div id="sems"><div class="card empty">Φόρτωση…</div></div>
-  </div>
-</section>
-
-<section class="soft" id="app">
-  <div class="in">
-    <h2>Πώς μπαίνω στην εφαρμογή</h2>
-    <div class="tabs" id="os-tabs"><button data-os="ios" class="on">iPhone</button><button data-os="android">Android</button></div>
-    <ol id="steps-ios">
-      <li>Άνοιξε αυτή τη σελίδα στο <b>Safari</b>.</li>
-      <li>Πάτα το κουμπί <b>Κοινοποίηση</b> (το τετράγωνο με το βελάκι).</li>
-      <li>Διάλεξε <b>«Προσθήκη στην Αρχική οθόνη»</b>.</li>
-      <li>Άνοιξε την εφαρμογή από το εικονίδιο και κάνε <b>Εγγραφή</b>.</li>
-    </ol>
-    <ol id="steps-android" class="hidden">
-      <li>Άνοιξε αυτή τη σελίδα στο <b>Chrome</b>.</li>
-      <li>Πάτα τις τρεις τελείες (⋮) πάνω δεξιά.</li>
-      <li>Διάλεξε <b>«Εγκατάσταση εφαρμογής»</b> ή «Προσθήκη στην αρχική οθόνη».</li>
-      <li>Άνοιξε την εφαρμογή και κάνε <b>Εγγραφή</b>.</li>
-    </ol>
-    <p style="margin-top:28px"><a class="btn tan" id="cta2" href="https://zuluteam6.web.app/">Άνοιγμα εφαρμογής</a></p>
-  </div>
-</section>
-
-<section id="faq">
-  <div class="in" style="max-width:720px">
-    <h2>Συχνές ερωτήσεις</h2>
-    <div class="faq">
-      <details><summary>Χρειάζομαι προηγούμενη εμπειρία;</summary><p>Τα σεμινάρια χτίζουν το ένα πάνω στο άλλο, ξεκινώντας από το CQB Basic. Αν δεν είσαι σίγουρος από πού να ξεκινήσεις, στείλε μας μήνυμα και θα σε καθοδηγήσουμε.</p></details>
-      <details><summary>Πώς κλείνω θέση;</summary><p>Από την εφαρμογή: κάνεις εγγραφή, διαλέγεις το σεμινάριο και δηλώνεις συμμετοχή. Αν το σεμινάριο έχει συμπληρωθεί, μπαίνεις σε λίστα αναμονής.</p></details>
-      <details><summary>Πότε και πού γίνονται τα σεμινάρια;</summary><p>Η ημερομηνία, η ώρα και η τοποθεσία φαίνονται σε κάθε σεμινάριο στο πρόγραμμα, και στην εφαρμογή.</p></details>
-      <details><summary>Τι εξοπλισμό χρειάζομαι;</summary><p>Οι απαιτήσεις διαφέρουν ανά σεμινάριο. Για λεπτομέρειες επικοινώνησε μαζί μας πριν την εγγραφή.</p></details>
+  <section id="ypiresies">
+    <div class="wrap">
+      <div class="eyebrow">01 · Υπηρεσίες</div>
+      <h2>Τι κάνουμε για εσάς κάθε μέρα</h2>
+      <p class="sub">Ξεκινήστε από την ανάγκη σας και ρωτήστε τον φαρμακοποιό. Αν κάτι λείπει, συχνά μπορούμε να το φέρουμε για την επόμενη μέρα.</p>
+      <div class="cards">
+        <article class="card">
+          <span class="num">Μετρήσεις</span>
+          <h3>Πίεση και σάκχαρο</h3>
+          <p>Γρήγορη μέτρηση στο φαρμακείο, χωρίς ραντεβού, με καθαρή εξήγηση του αποτελέσματος.</p>
+          <div class="foot"><a class="link" href="#epikoinonia">Ρωτήστε τον φαρμακοποιό</a></div>
+        </article>
+        <article class="card">
+          <span class="num">Γαληνικά</span>
+          <h3>Παρασκευές στο φαρμακείο</h3>
+          <p>Σκευάσματα κατά παραγγελία, σύμφωνα με ιατρική οδηγία και με ευθύνη του φαρμακοποιού.</p>
+          <div class="foot"><a class="link" href="#epikoinonia">Ρωτήστε τον φαρμακοποιό</a></div>
+        </article>
+        <article class="card">
+          <span class="num">Φροντίδα</span>
+          <h3>Δερμοκαλλυντικά και βρεφικά</h3>
+          <p>Επιλογές για πρόσωπο, σώμα, μαμά και μωρό, με συμβουλή ανά τύπο δέρματος.</p>
+          <div class="foot"><a class="link" href="#epikoinonia">Ρωτήστε τον φαρμακοποιό</a></div>
+        </article>
+        <article class="card">
+          <span class="num">Στο σπίτι</span>
+          <h3>Παράδοση κατ' οίκον</h3>
+          <p>Φέρνουμε την παραγγελία σας στο σπίτι, στην [περιοχή]. Καλέστε μας ή γράψτε στο WhatsApp.</p>
+          <div class="foot"><a class="link" href="#epikoinonia">Ρωτήστε τον φαρμακοποιό</a></div>
+        </article>
+        <article class="card">
+          <span class="num">Υγεία</span>
+          <h3>Συμπληρώματα και βιταμίνες</h3>
+          <p>Σωστή ενημέρωση για τη χρήση, ώστε να επιλέγετε μόνο ό,τι πραγματικά χρειάζεστε.</p>
+          <div class="foot"><a class="link" href="#epikoinonia">Ρωτήστε τον φαρμακοποιό</a></div>
+        </article>
+        <article class="card">
+          <span class="num">Βοηθήματα</span>
+          <h3>Ορθοπεδικά και ιατρικά είδη</h3>
+          <p>Επίδεσμοι, νάρθηκες, πιεσόμετρα, σακχαρόμετρα και συσκευές για το σπίτι.</p>
+          <div class="foot"><a class="link" href="#epikoinonia">Ρωτήστε τον φαρμακοποιό</a></div>
+        </article>
+      </div>
     </div>
-  </div>
-</section>
+  </section>
 
-<footer id="contact">
-  <div class="row">
-    <img src="assets/logo.png" alt="" width="74" height="74">
-    <div class="soc">
-      <a href="https://www.instagram.com/zuluteam6" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24"><path d="M12 7.200A4.800 4.800 0 1 0 12 16.800 4.800 4.800 0 0 0 12 7.200zm0 7.900a3.100 3.100 0 1 1 0-6.200 3.100 3.100 0 0 1 0 6.200zM17.100 6.100a1.100 1.100 0 1 0 0 2.200 1.100 1.100 0 0 0 0-2.200zM12 2.500c-2.600 0-2.900 0-3.900.1-1 0-1.700.2-2.300.4-.6.200-1.200.6-1.700 1.100S3.200 5.200 3 5.800c-.2.600-.4 1.300-.4 2.300-.1 1-.1 1.300-.1 3.900s0 2.900.1 3.900c0 1 .2 1.700.4 2.300.2.600.6 1.200 1.100 1.700s1.100.9 1.700 1.100c.6.200 1.300.4 2.300.4 1 .1 1.300.1 3.900.1s2.900 0 3.900-.1c1 0 1.700-.2 2.300-.4.600-.2 1.200-.6 1.700-1.100s.9-1.100 1.100-1.700c.2-.6.4-1.300.4-2.300.1-1 .1-1.300.1-3.900s0-2.900-.1-3.900c0-1-.2-1.700-.4-2.300-.2-.6-.6-1.200-1.100-1.700s-1.100-.9-1.700-1.100c-.6-.2-1.300-.4-2.300-.4-1-.1-1.300-.1-3.900-.1zm0 1.700c2.500 0 2.800 0 3.800.1.900 0 1.400.2 1.800.3.400.2.700.4 1 .7s.5.600.7 1c.1.400.3.900.3 1.800.1 1 .1 1.300.1 3.800s0 2.800-.1 3.800c0 .9-.2 1.400-.3 1.800-.2.400-.4.700-.7 1s-.6.500-1 .7c-.4.100-.9.300-1.800.3-1 .1-1.300.1-3.800.1s-2.800 0-3.800-.1c-.9 0-1.400-.2-1.800-.3-.4-.2-.7-.4-1-.7s-.5-.6-.7-1c-.1-.4-.3-.9-.3-1.800-.1-1-.1-1.300-.1-3.800s0-2.800.1-3.800c0-.9.2-1.400.3-1.800.2-.4.4-.7.7-1s.6-.5 1-.7c.4-.1.9-.3 1.800-.3 1-.1 1.300-.1 3.800-.1z"/></svg></a>
-      <a href="https://www.facebook.com/profile.php?id=61590785846755" target="_blank" rel="noopener" aria-label="Facebook"><svg viewBox="0 0 24 24"><path d="M24 12a12 12 0 1 0-13.900 11.900v-8.400H7.100V12h3V9.400c0-3 1.800-4.700 4.500-4.700 1.300 0 2.700.2 2.700.2v3h-1.500c-1.500 0-2 .9-2 1.900V12h3.400l-.5 3.500h-2.800v8.400A12 12 0 0 0 24 12z"/></svg></a>
-      <a href="https://www.youtube.com/channel/UCiZji3Q7XEtCVBpMYYuDLjg" target="_blank" rel="noopener" aria-label="YouTube"><svg viewBox="0 0 24 24"><path d="M23.500 6.200a3 3 0 0 0-2.100-2.100C19.500 3.600 12 3.600 12 3.600s-7.500 0-9.400.5A3 3 0 0 0 .5 6.200C0 8.100 0 12 0 12s0 3.900.5 5.800a3 3 0 0 0 2.100 2.100c1.900.5 9.400.5 9.400.5s7.500 0 9.400-.5a3 3 0 0 0 2.100-2.100c.5-1.900.5-5.800.5-5.800s0-3.900-.5-5.800zM9.600 15.600V8.400l6.200 3.600z"/></svg></a>
-      <a href="https://www.tiktok.com/@zulu.team.6" target="_blank" rel="noopener" aria-label="TikTok"><svg viewBox="0 0 24 24"><path d="M16.600 2h-3.200v13.400a2.800 2.800 0 1 1-2.800-2.800c.3 0 .6 0 .8.1V9.400a6 6 0 1 0 5.200 5.900V8.800a7.300 7.300 0 0 0 4.200 1.300V6.900A4.300 4.300 0 0 1 16.600 2z"/></svg></a>
+  <section id="frontida" class="white">
+    <div class="wrap">
+      <div class="eyebrow" id="seasonLabel">Φροντίδα της εποχής</div>
+      <h2>Ξεκινήστε από την ανάγκη σας</h2>
+      <p class="sub">Γενικές συμβουλές για την εποχή. Δεν αντικαθιστούν τη γνώμη του γιατρού ή του φαρμακοποιού σας. Οι θεματικές αλλάζουν κάθε λίγες εβδομάδες. [επεξεργασία κειμένων]</p>
+      <div class="cards">
+        <article class="card hl">
+          <span class="tag">Αυτή την περίοδο</span>
+          <h3>Ο χειμώνας ξεκινά. Φροντίστε τον λαιμό σας.</h3>
+          <p>Ρωτήστε τον φαρμακοποιό για απλές συμβουλές και καθημερινές συνήθειες που βοηθούν τον χειμώνα.</p>
+          <div class="foot"><a class="btn small" href="#epikoinonia">Ρωτήστε μας</a></div>
+        </article>
+        <article class="card">
+          <span class="tag" style="background:var(--sage)">Επόμενη θεματική</span>
+          <h3>Κρύο έξω, φροντίδα παντού</h3>
+          <p>Ενυδάτωση για χέρια και χείλη, για τις καθημερινές ανάγκες του χειμώνα.</p>
+          <div class="foot"><a class="btn small" href="#epikoinonia">Ρωτήστε μας</a></div>
+        </article>
+        <article class="card">
+          <span class="tag" style="background:var(--sage)">Επόμενη θεματική</span>
+          <h3>Το οικογενειακό φαρμακείο του σπιτιού</h3>
+          <p>Τι αξίζει να έχετε πρόχειρο στο σπίτι και πότε να το ελέγχετε για ημερομηνίες λήξης.</p>
+          <div class="foot"><a class="btn small" href="#epikoinonia">Ρωτήστε μας</a></div>
+        </article>
+      </div>
     </div>
+  </section>
+
+  <section id="poioi-eimaste">
+    <div class="wrap about">
+      <div class="photo" role="img" aria-label="Φωτογραφία φαρμακοποιού">Εδώ μπαίνει η φωτογραφία του φαρμακοποιού ή του καταστήματος</div>
+      <div>
+        <div class="eyebrow">02 · Το φαρμακείο</div>
+        <h2>Ο φαρμακοποιός σας, με το όνομά του</h2>
+        <p>[Ιστορία του φαρμακείου: από πότε λειτουργεί, πώς ξεκίνησε και τι το χαρακτηρίζει. Δύο με τρεις προτάσεις αρκούν.]</p>
+        <p>Ο [Ονοματεπώνυμο] είναι απόφοιτος του [Πανεπιστήμιο] και εξυπηρετεί την περιοχή από το [έτος].</p>
+        <ul class="timeline">
+          <li><b>[έτος]</b><span>Ίδρυση του φαρμακείου στο [Περιοχή]</span></li>
+          <li><b>[έτος]</b><span>Ανακαίνιση και νέες υπηρεσίες</span></li>
+          <li><b>Σήμερα</b><span>Προσωπική συμβουλή, μετρήσεις υγείας και παράδοση στο σπίτι</span></li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="episkepsi" class="white">
+    <div class="wrap">
+      <div class="eyebrow">03 · Επίσκεψη</div>
+      <h2>Πότε και πού θα μας βρείτε</h2>
+      <p class="sub">Το ωράριο ενημερώνεται αυτόματα. Για αργίες και εφημερίες δείτε το πρόγραμμα του συλλόγου.</p>
+      <div class="split">
+        <div class="card">
+          <h3>Ωράριο λειτουργίας</h3>
+          <table aria-label="Εβδομαδιαίο ωράριο"><tbody id="hoursBody"></tbody></table>
+          <p class="note">Τις αργίες και το καλοκαίρι το ωράριο μπορεί να αλλάζει. <a class="link" id="dutyLink" href="#">Εφημερίες περιοχής</a></p>
+        </div>
+        <div class="card" id="epikoinonia">
+          <h3>Επικοινωνία</h3>
+          <ul class="contact">
+            <li><small>Διεύθυνση</small><b>[Οδός] [00], [Περιοχή], [Τ.Κ.]</b></li>
+            <li><small>Τηλέφωνο</small><b>[210 000 0000]</b></li>
+            <li><small>Email</small><b>[email@example.gr]</b></li>
+          </ul>
+          <div class="cta">
+            <a class="btn" id="mapsLink" href="https://www.google.com/maps/search/?api=1&query=Athens">Οδηγίες στον χάρτη</a>
+            <a class="btn small" id="waLink2" href="https://wa.me/302100000000">WhatsApp</a>
+          </div>
+          <div class="map">Εδώ μπαίνει ο χάρτης Google (ενσωμάτωση στο τελικό site)</div>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <strong>DermaCode Pharmacy</strong>
+    <span>[Οδός] [00], [Περιοχή] · Τηλ. [210 000 0000] · [Ονοματεπώνυμο], φαρμακοποιός · ΑΦΜ [000000000]</span>
+    <small>Οι πληροφορίες της ιστοσελίδας έχουν ενημερωτικό χαρακτήρα και δεν αντικαθιστούν τη συμβουλή γιατρού ή φαρμακοποιού. <a href="#">Πολιτική απορρήτου</a> · <a href="#">Cookies</a></small>
+    <small>© <span id="year">2026</span> DermaCode Pharmacy</small>
   </div>
-  <div class="acc">
-    <details><summary>Zulu Team 6</summary><p>Training Group. Σεμινάρια τακτικής εκπαίδευσης.</p></details>
-    <details><summary>Σύνδεσμοι</summary><p><a href="#training">Σεμινάρια</a><br><a href="#seminars">Πρόγραμμα</a><br><a href="#app">Εγγραφή</a></p></details>
-    <details open><summary>Επικοινωνία</summary><p><a href="mailto:zuluteam6@hotmail.com">zuluteam6@hotmail.com</a></p></details>
-  </div>
-  <div class="copy">© Zulu Team 6 Training Group<br><a href="mailto:kofterakis@gmail.com" style="color:inherit; opacity:.7; text-decoration:none;">Made by kofterakis@gmail.com</a></div>
 </footer>
 
 <script>
-(function(){
-  var DIC = {
-"Εκπαίδευση στις βασικές αρχές τακτικής κίνησης και μάχης εντός κατοικημένων τόπων. Τακτική κίνηση, room clearing, σενάρια και αντιδράσεις": "Training in the basic principles of tactical movement and combat in built-up areas. Tactical movement, room clearing, scenarios and reactions",
-"Πέρα από τα βασικά: ομαδική δράση και πιο απαιτητικά σενάρια.": "Beyond the basics: team work and more demanding scenarios.",
-"Το υψηλότερο επίπεδο: σύνθετα σενάρια και συντονισμός ομάδας υπό πίεση.": "The highest level: complex scenarios and team coordination under pressure.",
-"Χειρισμός πιστολιού με σωστή τεχνική, ακρίβεια και ασφάλεια.": "Pistol handling with sound technique, accuracy and safety.",
-"Παρατήρηση, συγκάλυψη και τακτική του σκοπευτή στο πεδίο.": "Observation, concealment and sniper tactics in the field.",
-"Τακτική κίνηση περιπολίας και προσανατολισμός στο πεδίο.": "Tactical patrol movement and navigation in the field.",
-"«Καλύτερα να είσαι ένας πολεμιστής στον κήπο, παρά ένας κηπουρός στον πόλεμο.»": "“Better to be a warrior in a garden than a gardener in a war.”",
-"Ετοιμότητα που χτίζεται πριν χρειαστεί.": "Readiness that is built before it is needed.",
-"Η εφεδρεία έχει αποκτήσει πλέον κεντρικό ρόλο στην Ελλάδα. Όλο και περισσότεροι πολίτες θέλουν να είναι έτοιμοι να ανταποκριθούν όταν χρειαστεί, και όχι απλώς να υπάρχουν στα μητρώα.": "Reserve forces now play a central role in Greece. More and more citizens want to be ready to respond when it matters, not merely to exist on a register.",
-"Σκοπός μας είναι να τους δώσουμε τα εφόδια: σωστή τεχνική, ασφαλείς πρακτικές και αυτοπεποίθηση, μέσα από εκπαίδευση βασισμένη σε πραγματική εμπειρία. Θέλουμε ο εφεδρος, ο επαγγελματίας και ο απλός πολίτης να φεύγουν από κάθε σεμινάριο πιο ικανοί, πιο ασφαλείς και πιο έτοιμοι.": "Our purpose is to give them the tools: sound technique, safe practices and confidence, through training based on real experience. We want the reservist, the professional and the ordinary citizen to leave every seminar more capable, safer and better prepared.",
-"Ο σκοπός μας": "Our purpose",
-"Πίσω από το Zulu Team 6 Training Group βρίσκονται τρεις εκπαιδευτές, με περισσότερα από έξι χρόνια υπηρεσίας ο καθένας σε μονάδες ειδικών επιχειρήσεων. Όσα διδάσκουμε δεν προέρχονται από εγχειρίδια, αλλά από την πράξη και από εκπαιδεύσεις με πιστοποιήσεις του ΝΑΤΟ.": "Behind Zulu Team 6 Training Group are three instructors, each with more than six years of service in special operations units. What we teach does not come from manuals, but from practice and from NATO-certified training.",
-"Δεν απευθυνόμαστε σε λίγους εκλεκτούς. Απευθυνόμαστε σε όποιον έχει διάθεση να μάθει και να εξελιχθεί: επαγγελματίες που το χρειάζονται στη δουλειά τους, εφέδρους που θέλουν να μένουν έτοιμοι, και κάθε άνθρωπο με πραγματική θέληση.": "We do not train a select few. We train anyone with the will to learn and improve: professionals who need it in their work, reservists who want to stay ready, and anyone with genuine determination.",
-"Αυτό που μας ξεχωρίζει είναι ο τρόπος που μεταδίδουμε τη γνώση. Παίρνουμε την εμπειρία μας και την κάνουμε απλή και κατανοητή, ώστε ο καθένας να φεύγει από το σεμινάριο γνωρίζοντας κάτι που δεν ήξερε όταν ήρθε.": "What sets us apart is how we pass on knowledge. We take our experience and make it clear and simple, so that everyone leaves the seminar knowing something they did not know when they arrived.",
-"Κάθε σεμινάριο χτίζει πάνω στο προηγούμενο, ώστε να προχωράς βήμα βήμα.": "Each seminar builds on the previous one, so you progress step by step.",
-"Η εμπειρία γίνεται γνώση μόνο όταν μεταδίδεται σωστά.": "Experience becomes knowledge only when it is passed on well.",
-"Ερωτήσεις": "FAQ",
-"Συχνές ερωτήσεις": "Frequently asked questions",
-"Χρειάζομαι προηγούμενη εμπειρία;": "Do I need previous experience?",
-"Τα σεμινάρια χτίζουν το ένα πάνω στο άλλο, ξεκινώντας από το CQB Basic. Αν δεν είσαι σίγουρος από πού να ξεκινήσεις, στείλε μας μήνυμα και θα σε καθοδηγήσουμε.": "The seminars build on each other, starting with CQB Basic. If you are not sure where to start, send us a message and we will guide you.",
-"Πώς κλείνω θέση;": "How do I book a spot?",
-"Από την εφαρμογή: κάνεις εγγραφή, διαλέγεις το σεμινάριο και δηλώνεις συμμετοχή. Αν το σεμινάριο έχει συμπληρωθεί, μπαίνεις σε λίστα αναμονής.": "In the app: sign up, choose the seminar and register. If the seminar is full, you join the waiting list.",
-"Πότε και πού γίνονται τα σεμινάρια;": "When and where are the seminars held?",
-"Η ημερομηνία, η ώρα και η τοποθεσία φαίνονται σε κάθε σεμινάριο στο πρόγραμμα, και στην εφαρμογή.": "The date, time and location are shown for each seminar in the schedule and in the app.",
-"Τι εξοπλισμό χρειάζομαι;": "What equipment do I need?",
-"Οι απαιτήσεις διαφέρουν ανά σεμινάριο. Για λεπτομέρειες επικοινώνησε μαζί μας πριν την εγγραφή.": "Requirements differ per seminar. Contact us for details before you sign up.",
-"Σεμινάρια": "Seminars",
-"Πρόγραμμα": "Schedule",
-"Ποιοι είμαστε": "About us",
-"Εγγραφή": "Sign up",
-"Επικοινωνία": "Contact",
-"Εκπαίδευση βασισμένη στην εμπειρία": "Experience-based training",
-"Εγγραφή / Είσοδος στην εφαρμογή": "Sign up / Log in to the app",
-"Άνοιξες τη σελίδα μέσα από το Instagram.": "You opened this page from Instagram.",
-"Για να προσθέσεις την εφαρμογή στο κινητό σου, πάτα τις τρεις τελείες (⋯) πάνω δεξιά και διάλεξε": "To add the app to your phone, tap the three dots (⋯) at the top right and choose",
-"«Άνοιγμα στο Safari»": "“Open in Safari”",
-"(ή «Άνοιγμα στον browser»).": "(or “Open in browser”).",
-"Από τα βασικά μέχρι τα προχωρημένα": "From the basics to advanced",
-"Δες τα": "View",
-"Προσεχή σεμινάρια και διαθέσιμες θέσεις": "Upcoming seminars and available spots",
-"Εφαρμογή": "App",
-"Εγγραφή, πρόοδος και επίπεδα": "Sign-up, progress and levels",
-"Οδηγίες": "Guide",
-"Ιδιωτικές και προσαρμοσμένες εκπαιδεύσεις": "Private and custom training",
-"Εκπαίδευση σε": "Training in",
-"Στιγμιότυπα": "Snapshots",
-"Προσεχή σεμινάρια": "Upcoming seminars",
-"Φόρτωση…": "Loading…",
-"Πώς μπαίνω στην εφαρμογή": "How to get the app",
-"Άνοιξε αυτή τη σελίδα στο": "Open this page in",
-"Πάτα το κουμπί": "Tap the",
-"Κοινοποίηση": "Share",
-"(το τετράγωνο με το βελάκι).": "button (the square with the arrow).",
-"Διάλεξε": "Choose",
-"«Προσθήκη στην Αρχική οθόνη»": "“Add to Home Screen”",
-"Άνοιξε την εφαρμογή από το εικονίδιο και κάνε": "Open the app from its icon and tap",
-"Πάτα τις τρεις τελείες (⋮) πάνω δεξιά.": "Tap the three dots (⋮) at the top right.",
-"«Εγκατάσταση εφαρμογής»": "“Install app”",
-"ή «Προσθήκη στην αρχική οθόνη».": "or “Add to Home screen”.",
-"Άνοιξε την εφαρμογή και κάνε": "Open the app and tap",
-"Άνοιγμα εφαρμογής": "Open the app",
-"Training Group. Σεμινάρια τακτικής εκπαίδευσης.": "Training Group. Tactical training seminars.",
-"Σύνδεσμοι": "Links",
-"ή στείλε μας": "or send us a",
-"μήνυμα στο Instagram": "message on Instagram"
+/* Αλλάξτε εδώ τα στοιχεία. Ώρες "ΩΩ:ΛΛ", ημέρες 0=Κυριακή ... 6=Σάββατο. Κενός πίνακας = κλειστό. */
+const CONFIG = {
+  phone: "302100000000",
+  mapsQuery: "DermaCode Pharmacy [Οδός] [00] [Περιοχή]",
+  dutyUrl: "#",
+  hours: {
+    1: [["08:30","14:30"],["17:30","21:00"]],
+    2: [["08:30","15:00"]],
+    3: [["08:30","14:30"],["17:30","21:00"]],
+    4: [["08:30","14:30"],["17:30","21:00"]],
+    5: [["08:30","14:30"],["17:30","21:00"]],
+    6: [["09:00","15:00"]],
+    0: []
+  }
 };
-  var ARIA = {"Μενού": "Menu", "Είσοδος στην εφαρμογή": "Log in to the app", "Κλείσιμο": "Close"};
-  var META = { title:"Zulu Team 6 — Training Group", descEl:"Σεμινάρια εκπαίδευσης Zulu Team 6. Δες τα προσεχή σεμινάρια και κλείσε τη θέση σου από την εφαρμογή.", descEn:"Zulu Team 6 training seminars. See the upcoming seminars and book your spot in the app." };
-  var FLAG_UK = '<svg viewBox="0 0 60 40" aria-hidden="true"><clipPath id="ukc"><rect width="60" height="40" rx="3"/></clipPath><g clip-path="url(#ukc)"><rect width="60" height="40" fill="#012169"/><path d="M0 0l60 40M60 0L0 40" stroke="#fff" stroke-width="8"/><path d="M0 0l60 40M60 0L0 40" stroke="#C8102E" stroke-width="3"/><path d="M30 0v40M0 20h60" stroke="#fff" stroke-width="13"/><path d="M30 0v40M0 20h60" stroke="#C8102E" stroke-width="7"/></g></svg>', FLAG_GR = '<svg viewBox="0 0 60 40" aria-hidden="true"><clipPath id="grc"><rect width="60" height="40" rx="3"/></clipPath><g clip-path="url(#grc)"><rect width="60" height="40" fill="#0D5EAF"/><path d="M0 4.4h60M0 13.3h60M0 22.2h60M0 31.1h60" stroke="#fff" stroke-width="4.4"/><rect width="26.7" height="22.2" fill="#0D5EAF"/><path d="M0 11.1h26.7M13.3 0v22.2" stroke="#fff" stroke-width="4.4"/></g></svg>';
-  var LANG = "el";
-  try { LANG = localStorage.getItem("zt6lang") || ((navigator.language || "el").slice(0,2) === "el" ? "el" : "en"); } catch(e) { LANG = ((navigator.language || "el").slice(0,2) === "el") ? "el" : "en"; }
-  window.ZT_LANG = function(){ return LANG; };
-  var orig = new WeakMap();
-  function nodes(){
-    var w = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT, { acceptNode:function(n){ var pn = n.parentNode.nodeName; return (pn === "SCRIPT" || pn === "STYLE" || !n.nodeValue.trim()) ? NodeFilter.FILTER_REJECT : NodeFilter.FILTER_ACCEPT; } });
-    var a = [], n; while ((n = w.nextNode())) a.push(n); return a;
-  }
-  function unesc(t){ var d = document.createElement("textarea"); d.innerHTML = t; return d.value; }
-  var DIC2 = {}; Object.keys(DIC).forEach(function(k){ DIC2[unesc(k)] = unesc(DIC[k]); });
-  function apply(){
-    nodes().forEach(function(n){
-      if (!orig.has(n)) orig.set(n, n.nodeValue);
-      var o = orig.get(n), t = o.trim(), lead = o.match(/^\s*/)[0], trail = o.match(/\s*$/)[0];
-      n.nodeValue = (LANG === "en" && DIC2[t]) ? lead + DIC2[t] + trail : o;
-    });
-    document.querySelectorAll("[aria-label]").forEach(function(e){
-      var o = e.getAttribute("data-al") || e.getAttribute("aria-label"); e.setAttribute("data-al", o);
-      e.setAttribute("aria-label", LANG === "en" && ARIA[o] ? ARIA[o] : o);
-    });
-    document.querySelectorAll(".cap[data-en]").forEach(function(c){ c.textContent = LANG === "en" ? c.getAttribute("data-en") : c.getAttribute("data-el"); });
-    document.documentElement.lang = LANG;
-    var md = document.querySelector('meta[name="description"]'); if (md) md.content = LANG === "en" ? META.descEn : META.descEl;
-    var b = document.getElementById("lang"); if (b) b.innerHTML = LANG === "en" ? FLAG_GR : FLAG_UK;
-    if (window.ZT_REDRAW) window.ZT_REDRAW();
-  }
-  window.ZT_APPLY = apply;
-  document.addEventListener("DOMContentLoaded", function(){
-    document.getElementById("lang").addEventListener("click", function(){
-      LANG = LANG === "en" ? "el" : "en";
-      try { localStorage.setItem("zt6lang", LANG); } catch(e) {}
-      apply();
-    });
-    if (LANG === "en") apply(); else document.getElementById("lang").innerHTML = FLAG_UK;
+const DAYS = ["Κυριακή","Δευτέρα","Τρίτη","Τετάρτη","Πέμπτη","Παρασκευή","Σάββατο"];
+const toMin = s => { const [h,m] = s.split(":").map(Number); return h*60+m; };
+const fmt = r => r.length ? r.map(p => p[0]+" – "+p[1]).join("  ·  ") : "Κλειστά";
+
+function athensNow(){
+  const parts = new Intl.DateTimeFormat("en-GB",{timeZone:"Europe/Athens",weekday:"short",hour:"2-digit",minute:"2-digit",hour12:false}).formatToParts(new Date());
+  const get = t => parts.find(p => p.type===t).value;
+  const map = {Sun:0,Mon:1,Tue:2,Wed:3,Thu:4,Fri:5,Sat:6};
+  return { day: map[get("weekday")], min: Number(get("hour"))%24*60 + Number(get("minute")) };
+}
+
+function render(){
+  const now = athensNow();
+  const body = document.getElementById("hoursBody");
+  body.innerHTML = "";
+  [1,2,3,4,5,6,0].forEach(d => {
+    const tr = document.createElement("tr");
+    if (d === now.day) tr.className = "today-row";
+    tr.innerHTML = "<th scope='row'>"+DAYS[d]+"</th><td>"+fmt(CONFIG.hours[d])+"</td>";
+    body.appendChild(tr);
   });
-})();
-</script>
-<script>
-(function(){
-  // ---- Ρυθμίσεις ----
-  var FB = { projectId: "apothiki-oplismou", apiKey: "AIzaSyDIj8i9yRvm5b2Fi0tpCUxGnTIo839M1U0" }; // στο staging αντικαθίσταται αυτόματα από το build
-  var APP_URL = /zt6-staging|localhost|127\.0\.0\.1/.test(location.hostname) ? "https://zt6-stg-trainees.web.app/" : "https://zuluteam6.web.app/";
-  ["cta","cta2","login"].forEach(function(id){ var e=document.getElementById(id); if(e) e.href = APP_URL; });
-
-  var ua = navigator.userAgent || "";
-  var isIOS = /iPhone|iPad|iPod/i.test(ua) || (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1);
-
-  // ---- Άνοιγμα μέσα από το Instagram/Facebook (δεν επιτρέπει «Προσθήκη στην Αρχική») ----
-  if (/Instagram|FBAN|FBAV|FB_IAB|musical_ly|TikTok/i.test(ua)) document.getElementById("inapp").style.display = "block";
-
-  // ---- Οδηγίες ανάλογα με το κινητό ----
-  var tabs = document.querySelectorAll("#os-tabs button");
-  function showOS(os){
-    tabs.forEach(function(b){ b.classList.toggle("on", b.dataset.os === os); });
-    document.getElementById("steps-ios").classList.toggle("hidden", os !== "ios");
-    document.getElementById("steps-android").classList.toggle("hidden", os !== "android");
-  }
-  tabs.forEach(function(b){ b.addEventListener("click", function(){ showOS(b.dataset.os); }); });
-  showOS(isIOS ? "ios" : (/Android/i.test(ua) ? "android" : "ios"));
-
-  // ---- Προαιρετικό βίντεο: αν υπάρχει το αρχείο assets/story.mp4 εμφανίζεται ----
-  fetch("assets/story.mp4", { method:"HEAD" }).then(function(r){
-    var ct = r.headers.get("content-type") || "";
-    if (r.ok && /video/i.test(ct)) {
-      var v = document.getElementById("story-video"); v.src = "assets/story.mp4";
-      document.getElementById("video-sec").classList.remove("hidden");
+  const today = CONFIG.hours[now.day];
+  const open = today.find(p => now.min >= toMin(p[0]) && now.min < toMin(p[1]));
+  const status = document.getElementById("status");
+  const text = document.getElementById("statusText");
+  if (open){
+    status.className = "status open";
+    text.textContent = "Ανοιχτά τώρα, έως τις " + open[1];
+  } else {
+    status.className = "status closed";
+    const later = today.find(p => toMin(p[0]) > now.min);
+    if (later){
+      text.textContent = "Κλειστά τώρα, ανοίγουμε στις " + later[0];
+    } else {
+      for (let i=1;i<=7;i++){
+        const d = (now.day+i)%7;
+        if (CONFIG.hours[d].length){
+          text.textContent = "Κλειστά τώρα, ανοίγουμε " + (i===1 ? "αύριο" : DAYS[d]) + " στις " + CONFIG.hours[d][0][0];
+          break;
+        }
+      }
     }
-  }).catch(function(){});
-
-
-  // ---- Γκαλερί: διαβάζει το assets/gallery/gallery.json — [{ "type":"image"|"video", "src":"...", "poster":"...", "caption":"..." }] ----
-  function openLightbox(item){
-    var lb = document.createElement("div"); lb.className = "lightbox";
-    lb.innerHTML = (item.type === "video" ? '<video src="' + esc(item.src) + '" controls autoplay playsinline></video>' : '<img src="' + esc(item.src) + '" alt="">') + '<button type="button" aria-label="Κλείσιμο">✕</button>';
-    lb.addEventListener("click", function(e){ if (e.target.tagName !== "VIDEO" && e.target.tagName !== "IMG") lb.remove(); });
-    document.body.appendChild(lb);
   }
-  fetch("assets/gallery/gallery.json").then(function(r){ if (!r.ok) throw 0; return r.json(); }).then(function(items){
-    if (!Array.isArray(items) || !items.length) return;
-    var g = document.getElementById("gallery");
-    items.forEach(function(it){
-      var d = document.createElement("div"); d.className = "g";
-      var thumb = it.type === "video" ? (it.poster || "") : it.src;
-      d.innerHTML = (thumb ? '<img loading="lazy" src="' + esc(thumb) + '" alt="' + esc(it.caption || "") + '">' : '<video src="' + esc(it.src) + '#t=0.1" preload="metadata" muted playsinline></video>') +
-        (it.type === "video" ? '<div class="play"><i></i></div>' : "") + (it.caption ? '<div class="cap" data-el="' + esc(it.caption) + '" data-en="' + esc(it.caption_en || it.caption) + '">' + esc(EN() ? (it.caption_en || it.caption) : it.caption) + '</div>' : "");
-      d.addEventListener("click", function(){ openLightbox(it); });
-      g.appendChild(d);
-    });
-    document.getElementById("gallery-sec").classList.remove("hidden");
-  }).catch(function(){});
+}
 
-  // ---- Βίντεο στο φόντο της κορυφής (προαιρετικό): assets/hero.mp4 ----
-  fetch("assets/hero.mp4", { method:"HEAD" }).then(function(r){
-    if (r.ok && /video/i.test(r.headers.get("content-type") || "")) {
-      var h = document.getElementById("hero-bg");
-      h.innerHTML = '<video src="assets/hero.mp4" autoplay muted loop playsinline></video>'; h.classList.remove("hidden");
-    }
-  }).catch(function(){});
-
-  // ---- Προσεχή σεμινάρια (ζωντανά από τη βάση, δημόσια ανάγνωση) ----
-  var box = document.getElementById("sems");
-  function esc(t){ var d = document.createElement("div"); d.textContent = t == null ? "" : String(t); return d.innerHTML; }
-  function val(f){ if (!f) return null; if ("stringValue" in f) return f.stringValue; if ("integerValue" in f) return Number(f.integerValue); if ("timestampValue" in f) return new Date(f.timestampValue); if ("doubleValue" in f) return f.doubleValue; return null; }
-
-  // ---- Ημερολόγιο ----
-  function EN(){ return window.ZT_LANG && window.ZT_LANG() === "en"; }
-  var calEl = document.getElementById("cal"), calList = [], calY, calM;
-  function dkey(d){ return d.toLocaleDateString("en-CA", { timeZone:"Europe/Athens" }); }
-  function drawCal(){
-    var names = EN() ? ["January","February","March","April","May","June","July","August","September","October","November","December"] : ["Ιανουάριος","Φεβρουάριος","Μάρτιος","Απρίλιος","Μάιος","Ιούνιος","Ιούλιος","Αύγουστος","Σεπτέμβριος","Οκτώβριος","Νοέμβριος","Δεκέμβριος"];
-    var by = {}; calList.forEach(function(x){ var k = dkey(x.date); (by[k] = by[k] || []).push(x); });
-    var first = new Date(Date.UTC(calY, calM, 1)), lead = (first.getUTCDay() + 6) % 7, days = new Date(Date.UTC(calY, calM + 1, 0)).getUTCDate();
-    var minK = dkey(calList[0].date).slice(0,7), maxK = dkey(calList[calList.length-1].date).slice(0,7);
-    var cur = calY + "-" + String(calM + 1).padStart(2,"0"), today = dkey(new Date());
-    var h = '<div class="hd"><button type="button" id="cal-p" aria-label="' + (EN() ? "Previous month" : "Προηγούμενος μήνας") + '"' + (cur <= minK ? " disabled" : "") + '>‹</button><b>' + names[calM] + " " + calY + '</b><button type="button" id="cal-n" aria-label="' + (EN() ? "Next month" : "Επόμενος μήνας") + '"' + (cur >= maxK ? " disabled" : "") + '>›</button></div><div class="g7">';
-    (EN() ? ["M","T","W","T","F","S","S"] : ["Δ","Τ","Τ","Π","Π","Σ","Κ"]).forEach(function(w){ h += '<div class="wd">' + w + '</div>'; });
-    for (var i = 0; i < lead; i++) h += "<div></div>";
-    for (var d = 1; d <= days; d++) {
-      var k = cur + "-" + String(d).padStart(2,"0"), ev = by[k];
-      var full = ev && ev.every(function(x){ return x.capacity && (x.registered || 0) >= x.capacity; });
-      h += '<div class="d' + (ev ? " on" + (full ? " full" : "") : "") + (k === today ? " today" : "") + '"' + (ev ? ' data-k="' + k + '"' : "") + '>' + d + '</div>';
-    }
-    calEl.innerHTML = h + "</div>";
-    document.getElementById("cal-p").onclick = function(){ calM--; if (calM < 0) { calM = 11; calY--; } drawCal(); };
-    document.getElementById("cal-n").onclick = function(){ calM++; if (calM > 11) { calM = 0; calY++; } drawCal(); };
-    calEl.querySelectorAll(".d.on").forEach(function(c){ c.addEventListener("click", function(){
-      var els = document.querySelectorAll('#sems .sem[data-k="' + c.dataset.k + '"]');
-      document.querySelectorAll("#sems .sem.hl").forEach(function(e){ e.classList.remove("hl"); });
-      els.forEach(function(e){ e.classList.add("hl"); });
-      if (els[0]) els[0].scrollIntoView({ behavior:"smooth", block:"center" });
-    }); });
-  }
-  var lastList = null, lastErr = false;
-  window.ZT_REDRAW = function(){ if (lastList) render(lastList); else if (lastErr) box.innerHTML = '<div class="card empty">' + (EN() ? "See the upcoming seminars in the app." : "Δες τα προσεχή σεμινάρια μέσα στην εφαρμογή.") + '</div>'; };
-  function render(list){
-    lastList = list;
-    if (list.length) { calList = list; var f = dkey(list[0].date).split("-"); calY = +f[0]; calM = +f[1] - 1; calEl.classList.remove("hidden"); drawCal(); }
-    if (!list.length) { box.innerHTML = '<div class="card empty">' + (EN() ? 'No upcoming seminars at the moment.<br>Open the app and register your interest to be notified first.' : 'Δεν υπάρχουν προσεχή σεμινάρια αυτή τη στιγμή.<br>Μπες στην εφαρμογή και δήλωσε ενδιαφέρον για να ειδοποιηθείς πρώτος.') + '</div>'; calEl.classList.add("hidden"); return; }
-    box.innerHTML = list.map(function(s, i){
-      var day = s.date.toLocaleDateString((EN() ? "en-GB" : "el-GR"), { day:"numeric", timeZone:"Europe/Athens" });
-      var mon = s.date.toLocaleDateString((EN() ? "en-GB" : "el-GR"), { month:"short", timeZone:"Europe/Athens" });
-      var time = s.date.toLocaleTimeString((EN() ? "en-GB" : "el-GR"), { hour:"2-digit", minute:"2-digit", hour12:false, timeZone:"Europe/Athens" });
-      var left = s.capacity ? s.capacity - (s.registered || 0) : null;
-      var pill = left === null ? "" : (left > 0 ? '<span class="pill">' + (EN() ? (left === 1 ? "1 spot left" : left + " spots left") : (left === 1 ? "1 θέση ακόμα" : left + " θέσεις ακόμα")) + '</span>' : '<span class="pill full">' + (EN() ? "Full · waiting list" : "Συμπληρώθηκε · λίστα αναμονής") + '</span>');
-      return '<div class="sem" data-k="' + dkey(s.date) + '" style="animation-delay:' + (i * 60) + 'ms"><div class="date"><b>' + esc(day) + '</b><span>' + esc(mon) + '</span></div>' +
-        '<div style="flex:1"><div class="t">' + esc(s.name) + '</div><div class="m">' + esc(time) + (s.location ? " · " + esc(s.location) : "") + '</div>' + pill + '<div><a class="btn tan sbtn" href="' + APP_URL + '">' + (EN() ? 'Book a spot' : 'Κράτηση θέσης') + '</a></div></div></div>';
-    }).join("");
-  }
-  var url = "https://firestore.googleapis.com/v1/projects/" + FB.projectId + "/databases/(default)/documents/zt6_upcoming_seminars?pageSize=100&key=" + FB.apiKey;
-  fetch(url).then(function(r){ if (!r.ok) throw new Error(r.status); return r.json(); }).then(function(j){
-    var now = Date.now() - 3 * 3600 * 1000;
-    var list = (j.documents || []).map(function(d){
-      var f = d.fields || {}, cat = val(f.category), ev = val(f.event_name);
-      return { name: (cat === "Event" && ev && String(ev).trim()) ? String(ev).trim() : cat, date: val(f.date), location: val(f.location), capacity: val(f.capacity), registered: val(f.registered_count) };
-    }).filter(function(s){ return s.name && s.date && s.date.getTime() >= now; })
-      .sort(function(a, b){ return a.date - b.date; });
-    render(list);
-  }).catch(function(){
-    lastErr = true; box.innerHTML = '<div class="card empty">' + (EN() ? 'See the upcoming seminars in the app.' : 'Δες τα προσεχή σεμινάρια μέσα στην εφαρμογή.') + '</div>';
-  });
-})();
-</script>
-
-
-<script>
-(function(){
-  if (!location.hash) { window.scrollTo(0,0); window.addEventListener("load", function(){ if (!location.hash) window.scrollTo(0,0); }); }
-  document.querySelectorAll(".types .tp").forEach(function(t){
-    function tog(){ var was = t.classList.contains("open"); document.querySelectorAll(".types .tp").forEach(function(x){ x.classList.remove("open"); x.setAttribute("aria-expanded","false"); }); if (!was) { t.classList.add("open"); t.setAttribute("aria-expanded","true"); } }
-    t.addEventListener("click", tog);
-    t.addEventListener("keydown", function(e){ if (e.key === "Enter" || e.key === " ") { e.preventDefault(); tog(); } });
-  });
-  var bar=document.querySelector(".bar");
-  function sc(){ bar.classList.toggle("solid", (window.scrollY||0) > 40); }
-  window.addEventListener("scroll",sc,{passive:true}); sc();
-  var m=document.getElementById("menu");
-  var mo=document.getElementById("menu-open"); function openM(){ m.classList.add("on"); document.body.classList.add("menu-open"); }
-  mo.addEventListener("click",openM); mo.addEventListener("keydown",function(e){ if(e.key==="Enter"||e.key===" "){ e.preventDefault(); openM(); } });
-  function close(){ m.classList.remove("on"); document.body.classList.remove("menu-open"); }
-  document.getElementById("menu-close").addEventListener("click",close);
-  m.addEventListener("click",function(e){ if (e.target === m) close(); });
-  m.querySelectorAll("a").forEach(function(a){ a.addEventListener("click",close); });
-})();
+const maps = "https://www.google.com/maps/search/?api=1&query=" + encodeURIComponent(CONFIG.mapsQuery);
+document.getElementById("mapsLink").href = maps;
+document.getElementById("infoAddr").href = maps;
+document.getElementById("waLink").href = "https://wa.me/" + CONFIG.phone;
+document.getElementById("waLink2").href = "https://wa.me/" + CONFIG.phone;
+document.getElementById("dutyLink").href = CONFIG.dutyUrl;
+document.getElementById("year").textContent = new Date().getFullYear();
+render();
+setInterval(render, 60000);
 </script>
 </body>
 </html>
